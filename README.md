@@ -18,6 +18,8 @@ Sample Expo mobile app demonstrating authentication with Scalekit using the offi
 ### 1. Install Dependencies
 
 ```bash
+git clone https://github.com/scalekit-inc/expo-scalekit-sample.git
+cd expo-scalekit-sample
 npm install
 ```
 
@@ -26,7 +28,7 @@ npm install
 Create/update `.env` file:
 
 ```env
-EXPO_PUBLIC_SCALEKIT_ENV_URL=https://your-env.scalekit.com
+EXPO_PUBLIC_SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.com
 EXPO_PUBLIC_SCALEKIT_CLIENT_ID=your_client_id
 EXPO_PUBLIC_SCALEKIT_CLIENT_SECRET=your_client_secret
 ```
@@ -65,7 +67,7 @@ import { ScalekitProvider, useScalekit } from '@scalekit-sdk/expo';
 export default function App() {
   return (
     <ScalekitProvider
-      envUrl={process.env.EXPO_PUBLIC_SCALEKIT_ENV_URL}
+      envUrl={process.env.EXPO_PUBLIC_SCALEKIT_ENVIRONMENT_URL}
       clientId={process.env.EXPO_PUBLIC_SCALEKIT_CLIENT_ID}
       clientSecret={process.env.EXPO_PUBLIC_SCALEKIT_CLIENT_SECRET}
     >
@@ -133,7 +135,7 @@ This automatically sets up:
 All configuration is via environment variables (prefixed with `EXPO_PUBLIC_`):
 
 ```env
-EXPO_PUBLIC_SCALEKIT_ENV_URL=https://your-env.scalekit.com
+EXPO_PUBLIC_SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.com
 EXPO_PUBLIC_SCALEKIT_CLIENT_ID=your_client_id
 EXPO_PUBLIC_SCALEKIT_CLIENT_SECRET=your_client_secret
 ```
@@ -186,10 +188,10 @@ npm run android
 
 ### "Cannot find module '@scalekit-sdk/expo'"
 
-The SDK is currently linked locally. After it's published to npm:
+Install the published package:
 
 ```bash
-npm install @scalekit-sdk/expo@latest
+npm install @scalekit-sdk/expo
 ```
 
 ### Deep Linking Not Working

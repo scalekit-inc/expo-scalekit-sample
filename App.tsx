@@ -125,7 +125,7 @@ function AppScreen() {
 export default function App() {
   return (
     <ScalekitProvider
-      envUrl={process.env.EXPO_PUBLIC_SCALEKIT_ENV_URL || ''}
+      envUrl={process.env.EXPO_PUBLIC_SCALEKIT_ENVIRONMENT_URL || ''}
       clientId={process.env.EXPO_PUBLIC_SCALEKIT_CLIENT_ID || ''}
       clientSecret={process.env.EXPO_PUBLIC_SCALEKIT_CLIENT_SECRET || ''}
     >
